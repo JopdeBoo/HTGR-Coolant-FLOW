@@ -1,0 +1,10 @@
+5										! Number of segments
+0.005										! time step (s)
+0.1										! stopping condition. SS: dT/dt < cond, TD: N >= cond
+
+! Segment length & dx & theta &  T_w (K) & pump (Pa/m) & K(start) & mask
+1         15.0     5.0  0        0.0       0.0           0.0	    0			! From core to lower horizontal channel 
+2         100.0    5.0  np.pi/2  0.0       470.0  	 0.5        0			! Lower horizontal channel = pump (470 Pa/m)
+3         450.0    5.0  np.pi    523.15    0.0    	 0.5        1			! Heat exchanger
+4         100.0    5.0  -np.pi/2 0.0       0.0     	 0.5        0      		! Upper horizontal channel
+5         15.0     5.0  0        0.0       0.0    	 0.5        0			! From upper horizontal channel to core

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the MSc thesis it was developed in."
+title: "HTGR Coolant FLOW: a 1D compressible helium coolant flow model for prismatic HTGRs"
+authors:
+  - family-names: "de Boo"
+    given-names: "Jop"
+    affiliation: "Delft University of Technology"
+preferred-citation:
+  type: thesis
+  thesis-type: "MSc thesis"
+  title: "Modelling the Thermal-Hydraulics of High-Temperature Gas-Cooled Reactors for Marine Applications"
+  authors:
+    - family-names: "de Boo"
+      given-names: "Jop"
+  institution:
+    name: "Delft University of Technology"
+    city: "Delft"
+    country: "NL"
+  department: "Applied Physics"
+  year: 2024
+  month: 6

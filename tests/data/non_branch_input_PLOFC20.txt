@@ -1,0 +1,8 @@
+3	! n_seg
+0.05	! dt
+20	! cond
+
+! id L dx theta Tw fext K mask
+1 100 10 np.pi/2 523.15 0 0.35 0
+2 450 15 np.pi 523.15 0 0.35 1
+3 100 10 np.pi/2 523.15 0 0.35 0

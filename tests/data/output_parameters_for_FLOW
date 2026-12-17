@@ -1,0 +1,20 @@
+4	! number of levels
+3	! number of channels
+2	! cells per level
+
+! level top bottom
+1 420 315
+2 315 210
+3 210 105
+4 105 0
+
+! level qp heights
+1 397.813 337.187
+2 292.813 232.187
+3 187.814 127.187
+4 82.814 22.187
+
+! id perimeter name
+1 5.02655 ch1
+2 5.02655 ch2
+3 4.08407 ch3
