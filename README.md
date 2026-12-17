@@ -78,7 +78,7 @@ Here $\theta$ is the angle between the flow direction and gravity: $\theta=0$ me
 | Nusselt number | 4.364 (laminar, constant heat flux); Churchill (2100 ≤ Re < 3000); Gnielinski (Re ≥ 3000) | §2.6 |
 | Regime smoothing | tanh blending (`smooth()`, K = 0.005) of the Nu correlations at Re = 2100 and 3000, and of the friction factor at Re = 2100 and 3·10⁴. Without it the jumps between regimes stall convergence. | App. B |
 | Wall heat flux | Newton's law of cooling, $q' = \gamma P_w (T_w - T)$, with $\gamma = \mathrm{Nu}\,k_f/D_h$ | §2.6 |
-| Form losses | $\Delta p = K m |u_\mathrm{ref}|/(2A)$. Channel entrance K = 0.5 and exit K = 1.0 are set automatically from the local flow direction. Other K values come from the input. | §2.7 |
+| Form losses | $\Delta p = K m$ |$u_\mathrm{ref}|/(2A)$. Channel entrance K = 0.5 and exit K = 1.0 are set automatically from the local flow direction. Other K values come from the input. | §2.7 |
 
 Constants are hard-coded in every module: $g = 9.80665$ m/s², $R = 8.314462618$ J/(mol K), $M_m = 4.002602\times10^{-3}$ kg/mol, $c_p = 5190$ J/(kg K).
 
